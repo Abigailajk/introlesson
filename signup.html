@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+    
+    
+   <div>
+    <form autocomplete="on" action="" method="post">
+       <br>
+            <label><b>Firstname:</b> </label><br>
+            <input placeholder="e.g Henry" name="firstname" type="text" required min="1" max="30" class="fill"><br><br>
+
+            <label><b>Lastname:</b> </label><br>
+            <input placeholder="e.g Ann" name="lastname" type="text" required min="1" max="30" class="fill"><br><br>
+
+            <label><b>Email address:</b> </label><br>
+            <input placeholder="e.g abc@email.com" name="email" type="email" required min="11" max="60" class="fill"><br><br>
+
+            <label><b>Password:</b></label><br>
+            <input  name="password" type="password" required min="1" max="25" class="fill"><br><br>
+
+            <label><b> Phone number:</b> </label><br>
+            <input name="phone" type="number" required min="11" max="11" class="fill"><br><br>
+
+            <label><b>Gender:</b> </label><br>
+            <label><input name="gender" type="radio" value="male" required>Male</label>
+            <label><input name="gender" type="radio" value="female">Female</label>
+            <label><input name="gender" type="radio" value="male">Prefer not to say</label><br><br>
+
+            <label for="state"><b>State:</b> </label><br>
+            <select name="state" class="fill" required>
+                <option value="" >please select a state<br></option>
+                    <option value="abia">Abia</option>
+                    <option value="adamawa">Adamawa</option>
+                    <option value="akwaIbom">Akwa Ibom</option>
+                    <option value="anambra">Anambra</option>
+                    <option value="bauchi">Bauchi</option>
+                    <option value="Bayelsa">Bayelsa</option>
+                    <option value="benue">Benue</option>
+                    <option value="borno">Borno</option>
+                    <option value="crossriver">Cross River</option>
+                    <option value="delta">Delta</option>
+                    <option value="ebonyi">Ebonyi</option>
+                    <option value="edo">Edo</option>
+                    <option value="ekiti">Ekiti</option>
+                    <option value="enugu">Enugu</option>
+                    <option value="gombe">Gombe</option>
+                    <option value="imo">Imo</option>
+                    <option value="jigawa">Jigawa</option>
+                    <option value="kaduna">Kaduna</option>
+                    <option value="kano">Kano</option>
+                    <option value="kastina">Kastina</option>
+                    <option value="kebbi">Kebbi</option>
+                    <option value="kogi">Kogi</option>
+                    <option value="kwara">Kwara</option>
+                    <option value="lagos">Lagos</option>
+                    <option value="nasarawa">Nasarawa</option>
+                    <option value="niger">Niger</option>
+                    <option value="ogun">Ogun</option>
+                    <option value="ondo">Ondo</option>
+                    <option value="osun">Osun</option>
+                    <option value="oyo">Oyo</option>
+                    <option value="plateau">Plateau</option>
+                    <option value="rivers">Rivers</option>
+                    <option value="sokoto">Sokoto</option>
+                    <option value="taraba">Taraba</option>
+                    <option value="yobe">Yobe</option>
+                    <option value="zamfara">Zamfara</option>
+                    <option value="fct">Federal Capital Territory (FCT)</option>
+            </select><br><br>
+
+            <label><b>City:</b> </label><br>
+            <input name="city" type="text" required min="1" max="50"class="fill" ><br><br>
+
+            <label><b>Home address:</b> </label><br>
+            <input name="home" type="text" required min="1" max="200" class="fill"><br><br><br>
+
+            <input type="button" value="Submit" class="hoverme" id="submit">
+
+            <label>Already have an account? <a href="login.html" class="hoverme" > Login </a> </label>
+    
+
+
+        </fieldset>
+    </form>
+    
+
+            
+</div>
+</body>
+</html>

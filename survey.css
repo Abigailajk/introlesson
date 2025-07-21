@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(5, 244, 140);
+    font-family: sans-serif;
+}
+
+form{
+    background-color: white;
+    padding: 15px 50px 30px 5px;
+    border-radius: 25px;
+    box-shadow: 0 10px 15px rgb(0, 0, 0 ,0.5);
+}
+
+section{
+    display: flex;
+    justify-self: center;
+    margin-bottom: 50px;
+}
+
+h1{
+    justify-self: center;
+}
+
+div{
+    padding: 25px 50px 0 40px;
+}
+
+.enter{
+    width: 500px;
+    height: 30px;
+    border-radius: 12px;
+}
+
+#submit{
+    background-color:rgb(5, 244, 140);
+    text-align: center;
+    width: 300px;
+    height: 35px;
+    border: solid green;
+    border-radius: 15px;
+    font-weight: bolder;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.4);
+    margin-left: 150px;
+}
+

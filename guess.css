@@ -1,0 +1,42 @@
+body{
+    background: radial-gradient(yellow , rgb(255, 234, 0));
+    background-repeat: round; 
+    overflow-y: scroll;
+}
+.container{
+    background-color: white;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    height: 35%;
+    justify-self: center;
+    margin-top: 120px;
+    padding: 20px 20px; 
+    border-radius: 10px;
+}
+.item{
+    justify-items: center ;
+}
+button:hover{
+    background-color: rgb(25, 0, 255) !important;
+}
+#button{
+    justify-self: center !important;
+    width: 50%;
+    margin: 20px 0 20px 115px;
+    background-color:            rgb(200, 0, 255);
+    color: white;
+    height: 36px;
+    border: solid rgb(149, 0, 255)  2px;
+    border-radius: 12px;
+    font-size: medium;
+    cursor: pointer;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.2);
+}
+#inputvalue{
+    justify-self: center;
+    width: 25%;
+    margin: 20px 0 20px 165px;
+    height: 35px;
+}

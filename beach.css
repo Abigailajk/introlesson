@@ -1,0 +1,212 @@
+body , html{
+    height: 100%;
+    margin: 0;
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 400;
+    line-height: 1.5em;
+    color: #666;
+    background-color: rgb(255, 255, 255);
+}
+header {
+    display: flex;
+    justify-self: auto;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin-left: 4rem;
+    font-weight: bold;
+    font-size: larger;
+}
+.image {
+    width: 25px;
+    height: 25px;
+    margin: 15px  5px 0 0;
+}
+.picture1 ,.picture2, .picture3,.picture4,.picture5,.picture6{
+    position: relative;
+    opacity: 0.9;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.picture1{
+    background-image: url("../beach1.jpg");
+    min-height: 100%;
+}
+.picture2{
+    background-image: url("../beach2.jpg");
+    min-height: 100%;
+}
+.picture3{
+    background-image: url("../beach3.jpg");
+    min-height: 100%;
+}
+.picture4{
+    background-image: url("../beach4.jpg");
+    min-height: 800px;
+}
+.picture5{
+    background-image: url("../beach5.jpg");
+    min-height: 800px;
+
+}
+.picture6{
+    background-image: url("../beach6.jpg");
+    min-height: 800px;
+}
+section{
+    text-align: center;
+    padding: 20px 50px;
+    border: solid silver;
+}
+p{
+    text-align: left;
+}
+.light{
+    background-color: rgb(215, 243, 236);
+    color: #666 ;
+}
+.dark{
+    background-color: #4a4f54;
+    color: #ddd;
+}
+.stanza{
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    color: black;
+    font-size: 30px;
+    letter-spacing: 6px;
+    text-transform: uppercase;    
+}
+.others{
+ position: absolute;
+    top: 95%;
+    width: 100%;
+    text-align: center;
+    color: black;
+    font-size: 20px;
+    letter-spacing: 3px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.stanza .title{
+    background-color: #ddd;
+    padding: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border: wheat solid;
+    border-radius:45px 0 45px 0;
+    box-shadow: 5px 6px 4px rgb(0, 0, 0 , 0.4);
+}
+   
+@media  screen and (max-width:560px) {
+    body{
+        font-size: 13px;
+    }
+    .stanza .title{
+    padding: 10px;
+    border-radius:45px 0 45px 0;
+    font-size: 14px;
+    }
+    .stanza{
+    width: 450px;
+    font-size: 14px;
+    letter-spacing: 2px; 
+    }
+    .button{
+    width: 60px !important;
+    height:30px !important;
+    border: solid 2px   #85e3fd !important;
+    border-radius: 15px !important;
+    font-size: 8px !important;
+    }
+.image {
+    width: 12px;
+    height: 12px;
+    margin: 1px  1px 0 0;
+}
+header {
+    align-items: left;
+    gap: 3px !important;
+    margin-left: 2px;
+    width: 400px;
+}
+.picture1 ,.picture2, .picture3,.picture4,.picture5,.picture6{
+    background-attachment: scroll;
+    min-width: 100%;
+    min-height: 400px;
+}
+ul {
+    gap: 5px !important;
+    margin-left: 3px !important;
+}
+footer{
+    padding: 15px 0 10px 5px !important;
+    width: 560px;
+    font-size: 8px;
+}
+#photo {
+    width: 12px;
+    height: 2px;
+}
+.others{
+    width: 100%;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+section{
+    padding: 12px 30px;
+}
+}
+ul {
+    display: flex;
+    justify-self:auto;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin-left: 1rem;
+}
+nav {
+    margin-left: 0;
+}
+#photo {
+    width: 26px;
+    height: 26px;
+}
+a:link {
+    color: rgb(110, 110, 110);
+    cursor: pointer;
+}
+a:hover{
+    color: black;
+}
+#hoverme:hover{
+    background-color: #85e3fd;
+}
+a:active{
+    color: blueviolet;
+}
+.button{
+    width: 140px;
+    height:54px;
+    border: solid 3px   #85e3fd;
+    border-radius: 27px;
+    padding: 0;
+    color:  black;
+    transition: all 0.3s ease;
+    justify-content: left;
+    box-shadow: 5px 6px 4px rgb(0, 0, 0 , 0.3);
+    font-size: 15px;
+}
+#final{
+    margin-bottom: 50px;
+    box-shadow: 0 5px 0 rgb(0,0,0,0.3);
+}
+
+footer{
+    background-color: rgb(208, 235, 236);
+    padding: 25px 0 10px 300px;
+    justify-content: ;
+}

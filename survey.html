@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>survey</title>
+    <link rel="stylesheet" href="survey.css">
+</head>
+<body>
+    <h1>GeeksforGeeks Survey Form</h1>
+    <section>
+    <form>
+        <div>
+    <label for="Name"Name>Name</label><br>
+        <input type="text" placeholder="Enter your name" name="name" class="enter">
+    </label><br><br>
+        </div>
+    <div>
+    <label for="Email">Email<br>
+        <input type="email" placeholder="Enter your email" name="email" class="enter">
+    </label><br><br>
+    </div>
+    <div>
+    <label for="Age">Age<br>
+        <input type="number" placeholder="Enter your age" name="age" class="enter">
+    </label><br><br>
+    </div>
+    <div>
+    <label for="description">Which option best describes you?<br>
+        <select name="state" class="enter">
+            <option value="student"> Student</option>
+            <option value="intern">Intern</option>
+            <option value="professional">Professional</option>
+        </select>
+    </label><br><br>
+    </div>
+    <div>
+    <label>Would you recommend GeeksforGeeks to a friend?</label><br>
+    <label><input type="radio" value="yes" name="recommendation">Yes</label><br>
+    <label><input type="radio" value="no" name="recommendation">No</label><br>
+    <label><input type="radio" value="maybe" name="recommendation">Maybe</label><br><br>
+    </div>
+    <div>
+    <label>Languages and Frameworks known <small>(check all that apply)</small>
+    </label><br>
+    <label ><input type="checkbox" value="c" name="lang">C</label><br>
+    <label ><input type="checkbox" value="cplus" name="lang">C++</label><br>
+    <label ><input type="checkbox" value="c" name="lang">C#</label><br>
+    <label ><input type="checkbox" value="java" name="lang">Java</label><br>
+    <label ><input type="checkbox" value="python" name="lang">Python</label><br>
+    <label ><input type="checkbox" value="javascript" name="lang">JavaScript</label><br>
+    <label ><input type="checkbox" value="react" name="lang">React</label><br>
+    <label ><input type="checkbox" value="angular" name="lang">Angular</label><br>
+    <label ><input type="checkbox" value="django" name="lang">Django</label><br>
+    <label ><input type="checkbox" value="spring" name="lang">Spring</label><br><br>
+    </div>
+    <div>
+    <label>Any comments or suggestions</label><br>
+    <textarea class="enter" placeholder="Enter your comment here"></textarea><br><br><br>
+    </div>
+    <button value="submit" id="submit">submit</button><br><br>
+</form>
+</section>
+</body>
+</html>

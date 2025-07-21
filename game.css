@@ -1,0 +1,45 @@
+body{
+    background: radial-gradient(lightblue,skyblue);
+    height: 100%;
+}
+
+#container{
+    margin-top: 20px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+    border-radius: 10px;
+    height: 480px;
+    width: 450px;
+    justify-self: center;
+    padding: 20px 20px 20px 50px;
+}
+
+.options:hover{
+    background: linear-gradient(90deg, skyblue,rgb(61, 155, 206)) ;
+    cursor: pointer;
+}
+.options{
+    width: 40% !important;
+    align-content:center ;
+    margin-bottom: 18px;
+    height: 35px;
+    border-radius: 13px;
+}
+
+#button{
+    display: flex;
+    justify-content:space-between ;
+}
+
+.button{
+    width: 95px;
+    height: 25px;
+    border-radius: 10px;
+}
+
+.button:hover{
+    background-color: rgb(44, 132, 226);
+    cursor: pointer;
+}

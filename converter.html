@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit converter</title>
+    <link rel="stylesheet" href="converter.css">
+</head>
+<body>
+    <div id="face">
+        <h1>Unit converter</h1>
+        <input placeholder="Enter value.." type="number" id="inputvalue" step="any">
+        <select name="units" id="conversion">
+            <option value="" selected disabled>select a unit to convert</option>
+            <optgroup label="Length"></optgroup>
+            <option value="ftToMeters">feet(ft) to meters(m)</option>
+            <option value="metersToFt">meters(m) to feet(ft)</option>
+            <option value="inToMm">inches(in) to millimeters(mm)</option>
+            <option value="MmToIn">millimeters(mm) to inches(in)</option>
+            <option value="milToMm">Miles(mil) to millimeters(mm)</option>
+            <option value="mmToMil"> millimeters(mm) to miles(mil)</option>
+            <option value="yardToMeters">yards(yd) to meters(m) </option>
+            <option value="metersToYard">meters(m) to yards(yd)</option>
+            <option value="kmToMil">kilometers(km) to miles(mil)</option>
+            <option value="milToKm">miles(mil) to kilometers(km) </option>
+            <optgroup label="Area">
+            <option value="ft_sqToMetre_Sq">feet sq to meter sq</option>
+            <option value="meters_sqToFt_sq">meter sq to feet sq</option>
+            <option value="in_sqToMm_sq">inches to millimeter sq </option>
+            <option value="mm_sqToIn_sq">millimeter sq to inch sq </option>
+            <option value="acreToMeter_sq">acre to meter sq</option>
+            <option value="meter_sqToAcre">meter sq to acre</option>
+            </optgroup>
+        </select>
+        <div>
+        <button id="convertbtn" onclick="show()" >Convert</button></div>
+        <p id="result"> </p>
+    </div>
+   
+    <script src="converter.js"></script>
+</body>
+</html>
